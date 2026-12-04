@@ -1,7 +1,7 @@
 ---
 layout: academic
 sitemap: true
-description: "Xinran Liu is an Economics Ph.D. candidate at UC Riverside researching econometrics, macroeconometrics, causal inference, and forecast combination."
+description: "Xinran Liu is an Economics Ph.D. candidate at UC Riverside researching econometrics, macroeconometrics, causal inference, forecast combination, and machine learning."
 title: Home
 permalink: /
 home: true
@@ -24,9 +24,9 @@ home: true
 
 <p class="home-market">I am on the 2026–2027 academic job market.</p>
 
-<p class="home-intro">My research is in econometrics and macroeconometrics, with interests in causal inference and forecast combination. I study the identification and estimation of monetary policy effects, and develop methods for reliable inference across alternative models of macroeconomic dynamics.</p>
+<p class="home-intro">My research is in econometrics and macroeconometrics, with interests in causal inference, forecast combination, and machine learning. I study the identification and estimation of monetary policy effects, and develop methods for reliable inference across alternative models of macroeconomic dynamics.</p>
 
 <section class="home-fields" aria-labelledby="research-fields">
   <h2 id="research-fields">Research Fields</h2>
-  <p><span>Econometrics</span> · <span>Macroeconometrics</span> · <span>Causal Inference</span> · <span>Forecast Combination</span></p>
+  <p><span>Econometrics</span> · <span>Macroeconometrics</span> · <span>Causal Inference</span> · <span>Forecast Combination</span> · <span>Machine Learning</span></p>
 </section>
