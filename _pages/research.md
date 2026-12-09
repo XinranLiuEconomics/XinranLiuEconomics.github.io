@@ -38,5 +38,6 @@ section: research
   <ul class="presentation-list">
     <li><span>Asian Meeting of the Econometric Society (AMES), Hong Kong</span><span class="presentation-meta">Presented, June 2026</span><span class="presentation-paper">Wasserstein Distributional Synthetic Controls</span></li>
     <li><span>Midwest Econometrics Group (MEG), Cincinnati</span><span class="presentation-meta">Presented, October 2026</span><span class="presentation-paper"><a href="#jmp">Generated Instruments with Validation Data</a></span></li>
+    <li><span>CEC (Oral Presentation)</span><span class="presentation-meta">Upcoming, March 2027</span><span class="presentation-paper"><a href="#jmp">Generated Instruments with Validation Data</a></span></li>
   </ul>
 </section>
