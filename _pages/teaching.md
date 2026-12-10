@@ -43,7 +43,7 @@ section: teaching
 
 <section class="teaching-section teaching-awards" aria-labelledby="teaching-awards">
   <h2 id="teaching-awards">Teaching Awards</h2>
-  <p class="award-name"><strong>Outstanding Teaching Assistant Award</strong><span class="award-years">2024 &amp; 2026</span></p>
+  <p class="award-name"><strong>Outstanding Teaching Assistant Award</strong><span class="award-years">2024 &amp; 2026 <a href="{{ '/assets/pdf/Outstanding_Teaching_Award_2026.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">[Certificate (2026)]</a></span></p>
   <p class="award-institution">Graduate Division, University of California, Riverside</p>
 </section>
 
