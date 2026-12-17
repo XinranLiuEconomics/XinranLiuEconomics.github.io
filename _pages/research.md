@@ -1,7 +1,7 @@
 ---
 layout: academic
 sitemap: true
-description: "Research by Xinran Liu at UC Riverside on econometrics and monetary policy, including Generated Instruments with Validation Data."
+description: "Research by Xinran Liu at UC Riverside on econometrics and monetary policy, including generated instruments and lag-selected local projections."
 title: Research
 permalink: /research/
 section: research
@@ -14,6 +14,7 @@ section: research
 .paper-authors { margin: 0 0 24px; color: #697174; font-size: 14px; }
 .paper-abstract { border-top: 1px solid #e3e7e8; padding-top: 18px; }
 .paper-abstract p { margin: 0; font-size: 16px; line-height: 1.8; }
+.research-paper + .research-paper { margin-top: 32px; padding-top: 26px; border-top: 1px solid #e3e7e8; }
 .research-presentations { max-width: 900px; margin-top: 32px; padding-top: 26px; border-top: 1px solid #e3e7e8; }
 .presentation-list { list-style: none; margin: 0; padding: 0; }
 .presentation-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 3px 20px; padding: 6px 0; font-size: 14px; }
@@ -23,13 +24,22 @@ section: research
 </style>
 
 <article class="research-paper" id="jmp" aria-labelledby="generated-iv-title">
-  <p class="paper-label">Job Market Paper</p>
+  <p class="paper-label">Job Market Paper 1</p>
   <h2 class="paper-title" id="generated-iv-title">Generated Instruments with Validation Data</h2>
   <p class="paper-authors">with Dingli Wang</p>
   <p class="paper-links"><a href="https://ssrn.com/abstract=7625919" target="_blank" rel="noopener noreferrer">SSRN</a> · <a href="{{ '/assets/pdf/Xinran_MEG-2.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Slides (PDF)</a></p>
   <section class="paper-abstract" aria-labelledby="generated-iv-abstract">
     <h3 id="generated-iv-abstract">Abstract</h3>
     <p>Which conclusions about the yield response to Federal Open Market Committee (FOMC) news survive when the policy instrument is imperfect? We study nominal and real yields and inflation compensation around 92 FOMC meetings using an instrument constructed from changes in money-market rates around FOMC announcements. Because the instrument may also reflect nonpolicy news, we use historical benchmark data to quantify the resulting instrument error. Treating the instrument as valid, both nominal and real yields rise, with real yields rising more. Allowing the instrument to be imperfect, the evidence that both yields rise remains more robust than their ordering. This validation evidence therefore distinguishes which parts of the yield response continue to support a policy interpretation.</p>
+  </section>
+</article>
+
+<article class="research-paper" id="jmp2" aria-labelledby="lag-lp-title">
+  <p class="paper-label">Job Market Paper 2</p>
+  <h2 class="paper-title" id="lag-lp-title">Uniform Inference for Lag-Selected Local Projections</h2>
+  <section class="paper-abstract" aria-labelledby="lag-lp-abstract">
+    <h3 id="lag-lp-abstract">Abstract</h3>
+    <p>We show that conventional local projection confidence intervals can remain uniformly valid after data-dependent lag selection, without requiring consistent model selection. A sharp condition, covering AIC and BIC under potentially infinite-order dynamics, characterizes when this holds and clarifies the robustness of LPs relative to post-selection VAR inference.</p>
   </section>
 </article>
 
